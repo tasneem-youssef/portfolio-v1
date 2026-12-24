@@ -5,7 +5,7 @@ function Typer() {
   const el = React.useRef(null);
   React.useEffect(() => {
     const typed = new Typed(el.current, {
-      strings: ['React web developer','front-end Developer'],
+      strings: ['front-end Developer','MERN Stack developer],
       typeSpeed: 80,
       backSpeed: 70,
       startDelay: 300,
