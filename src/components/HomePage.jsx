@@ -16,7 +16,6 @@ import DownloadIcon from "@mui/icons-material/Download";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import FacebookIcon from "@mui/icons-material/Facebook";
-import InstagramIcon from "@mui/icons-material/Instagram";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import Typer from "./typer.jsx";
@@ -363,13 +362,7 @@ const HomePage = () => {
                 >
                   <FacebookIcon />
                 </div>
-                <div
-                  variant="soft"
-                  component="a"
-                  href="https://www.instagram.com/"
-                >
-                  <InstagramIcon />
-                </div>
+            
               </Stack>
             </Grid>
             <Grid xs={12} md={7} data-aos="fade-left">
