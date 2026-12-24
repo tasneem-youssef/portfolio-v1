@@ -8,7 +8,6 @@ import ModalClose from '@mui/joy/ModalClose';
 import Menu from '@mui/icons-material/Menu';
 import '../../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import { BsFacebook } from 'react-icons/bs'
-import { BsInstagram } from 'react-icons/bs'
 import { SiLinkedin } from 'react-icons/si'
 import { BsGithub } from 'react-icons/bs';
 import Nav from 'react-bootstrap/Nav';
@@ -72,14 +71,6 @@ export default function MenuButton() {
                 <a href="https://www.facebook.com/tasn13eem/">
                   <BsFacebook id="ICON" />
                 </a>
-              </Tooltip>
-            </Sheet>
-
-            <Sheet className="sheet">
-              <Tooltip title="instagram" arrow placement="bottom">
-                <div>
-                  <BsInstagram id="ICON" />
-                </div>
               </Tooltip>
             </Sheet>
 
